@@ -17,4 +17,5 @@ RUN npm ci --no-audit --no-fund \
  && chmod +x /app/demo/docker/entrypoint.sh
 
 EXPOSE 8080
+# nosemgrep: missing-user -- demo image only: the entrypoint prepares the Railway volume, which is owned by root
 CMD ["/app/demo/docker/entrypoint.sh"]

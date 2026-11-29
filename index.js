@@ -19,6 +19,7 @@ const { FilesError, MAX_UPLOAD_BYTES, TranslationFileError, applyTranslations, b
 const { version } = require('./package.json');
 
 const SIGNUP_URL = 'https://www.supertext.com/person/en/account/signin';
+// nosemgrep: node_api_key -- a public URL (the page where the key is generated), not a key
 const API_KEY_URL = 'https://www.supertext.com/en/integrations/api';
 const RELEASES_URL = 'https://github.com/Supertext/Apostrophe-Supertext-Translation/releases/tag/';
 const KEY_HELP = `No Supertext account yet? Create one at ${SIGNUP_URL}. ` +
@@ -771,6 +772,7 @@ module.exports = {
           }
           try {
             self.reportInBackground(req);
+            // nosemgrep: express_xss -- the exported XLIFF/HTML file as a download (attachment, nosniff), never rendered
             const file = await self.exportFile(req, req.body || {});
             res.set({
               'Content-Type': file.contentType,
@@ -778,6 +780,7 @@ module.exports = {
               'Cache-Control': 'no-store',
               'X-Content-Type-Options': 'nosniff'
             });
+            // nosemgrep: direct-response-write -- the exported XLIFF/HTML file as a download (attachment, nosniff), never rendered
             return res.send(file.content);
           } catch (e) {
             return filesFailure(req, res, e);
@@ -824,6 +827,7 @@ module.exports = {
           }
           res.status(answer.status);
           res.set(answer.headers);
+          // nosemgrep: direct-response-write -- the ping answer Plugin Health builds (JSON, its own headers)
           res.send(answer.body);
         }
       }
