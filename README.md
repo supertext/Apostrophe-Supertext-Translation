@@ -1,5 +1,7 @@
 # Supertext Translation for ApostropheCMS
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17894/badge)](https://www.bestpractices.dev/projects/17894)
+
 AI translation for [ApostropheCMS](https://apostrophecms.com) by [Supertext](https://www.supertext.com). The module plugs Supertext into Apostrophe's own **Localize…** step: editors select the locales, tick **Translate text content**, and every copy is translated by Supertext AI before Apostrophe saves it as a draft for review.
 
 ![Demo: an editor opens Localize… on an English page in ApostropheCMS, picks Deutsch and Français, ticks Translate text content, and the German draft appears, translated by Supertext](docs/images/demo.gif)
@@ -112,6 +114,8 @@ Supertext offers AI and professional translation plugins for these systems:
 ## Support
 
 Questions, problems or ideas? Use the [Supertext support form](https://integrations.supertext.com/en/support?platform=apostrophecms): describe what happened and you get an answer by email, in your language. Requests are tracked as issues in this repository, without your name and email address. Developers are welcome to open issues and pull requests here directly. Security issues: see [SECURITY.md](SECURITY.md).
+
+Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
