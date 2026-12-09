@@ -1,6 +1,6 @@
 # Supertext Translation for Apostrophe: public demo (Railway). Build context = repository root:
 #   docker build -f demo/Dockerfile -t supertext-apostrophe-demo .
-FROM node:26-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c
+FROM node:26-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389
 
 ENV NODE_ENV=production APOS_RELEASE_ID=supertext-demo PORT=8080
 WORKDIR /app/demo

@@ -4,6 +4,10 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+### Changed
+
+- node-html-parser 9.0.17 (was 9.0.7). The demo image runs on Debian 13 "trixie" (`node:26-trixie-slim`, was bookworm).
+
 ### Security
 
 - Export and import no longer show the text of unexpected server errors to editors; they get a plain message (all four interface languages) and the details stay in the server log.
