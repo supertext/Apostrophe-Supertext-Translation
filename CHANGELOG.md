@@ -6,7 +6,7 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ### Changed
 
-- node-html-parser 9.0.17 (was 9.0.7). The demo image runs on Debian 13 "trixie" (`node:26-trixie-slim`, was bookworm).
+- node-html-parser 9.0.22 (was 9.0.7). The demo image runs on Debian 13 "trixie" (`node:26-trixie-slim`, was bookworm).
 
 ### Security
 
