@@ -6,6 +6,7 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ### Changed
 
+- Version reports and the ping answer name the plugin by its slug, `apostrophe-supertext-translation`: the GitHub repository name in lower case, the identifier Supertext uses for it everywhere (admin plane, platform-api, Plugin Health). It sent `Apostrophe-Supertext-Translation` before; Plugin Health maps the old name, so the installation keeps its history. Requests to the Supertext API keep their User-Agent.
 - node-html-parser 9.0.22 (was 9.0.7). The demo image runs on Debian 13 "trixie" (`node:26-trixie-slim`, was bookworm).
 
 ### Security

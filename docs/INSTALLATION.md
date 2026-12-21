@@ -225,7 +225,7 @@ Reports go from the server only, on back-end requests (status screen, translatio
 
 **Send configuration to Supertext** (status screen, administrators): when you contact Supertext support, this button sends, in one report, the npm modules installed in the site (name and version; ApostropheCMS's own and this one are left out) and the Supertext language of each locale. Nothing else is sent, and nothing at all while version information is off.
 
-**Ping address:** `GET <site URL>/api/v1/supertext-apostrophe-translation/ping?challenge=…` (shown on the status screen). Supertext calls it to see whether the site is reachable from the internet. It needs no login, isn't cached, and answers only `{"ok":true,"plugin":"Apostrophe-Supertext-Translation","challenge":"…"}` — no versions, settings or data. If a firewall or an authentication proxy protects the site, allow this path.
+**Ping address:** `GET <site URL>/api/v1/supertext-apostrophe-translation/ping?challenge=…` (shown on the status screen). Supertext calls it to see whether the site is reachable from the internet. It needs no login, isn't cached, and answers only `{"ok":true,"plugin":"apostrophe-supertext-translation","challenge":"…"}` — no versions, settings or data. If a firewall or an authentication proxy protects the site, allow this path.
 
 ### Permissions
 

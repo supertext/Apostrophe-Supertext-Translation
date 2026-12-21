@@ -4,7 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const { Reporting, PLUGIN_NAME, installedModules, siteUrl, absoluteUrl, versionReportsEnabled } = require('../lib/reporting');
+const { Reporting, PLUGIN_SLUG, installedModules, siteUrl, absoluteUrl, versionReportsEnabled } = require('../lib/reporting');
 const { SDK_VERSION } = require('../lib/sdk');
 
 function setup({ apiKey = 'secret-key', versionReports, features = 200 } = {}) {
@@ -71,7 +71,7 @@ test('first back-end request: key check and an installed report with the callbac
   assert.equal(keyChecks.length, 1);
   assert.equal(reports.length, 1);
   const report = reports[0];
-  assert.equal(report.plugin.name, PLUGIN_NAME);
+  assert.equal(report.plugin.name, PLUGIN_SLUG);
   assert.equal(report.plugin.version, '1.2.3');
   assert.deepEqual(report.system, { name: 'ApostropheCMS', version: '4.33.0' });
   assert.equal(report.site_url, 'https://www.example.ch');
@@ -151,7 +151,7 @@ test('ping: echoes a valid challenge, refuses anything else', () => {
   assert.equal(ok.headers['Cache-Control'], 'no-store');
   assert.deepEqual(JSON.parse(ok.body), {
     ok: true,
-    plugin: PLUGIN_NAME,
+    plugin: PLUGIN_SLUG,
     challenge: 'abcdefghijklmnop1234'
   });
   assert.equal(reporting.ping('<script>').status, 400);

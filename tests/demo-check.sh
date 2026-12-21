@@ -40,7 +40,7 @@ grep -qF 'Locale de: de-CH (politeness more)' <<< "$out"
 # Commando Center: the public ping (no login) and the reports the stand-in received.
 ping=$(curl -sf -D - "$B/api/v1/supertext-apostrophe-translation/ping?challenge=ci-challenge-0123456789")
 grep -qi '^cache-control: no-store' <<< "$ping"
-grep -qF '{"ok":true,"plugin":"Apostrophe-Supertext-Translation","challenge":"ci-challenge-0123456789"}' <<< "$ping"
+grep -qF '{"ok":true,"plugin":"apostrophe-supertext-translation","challenge":"ci-challenge-0123456789"}' <<< "$ping"
 test "$(curl -s -o /dev/null -w '%{http_code}' "$B/api/v1/supertext-apostrophe-translation/ping?challenge=bad")" = 400
 reports=$(curl -sf http://127.0.0.1:8765/reports)
 grep -qE '"event":"(installed|check)"' <<< "$reports"
