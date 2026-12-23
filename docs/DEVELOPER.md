@@ -295,6 +295,8 @@ Dependabot (`.github/dependabot.yml`) opens weekly pull requests: minor and patc
 
 Known advisories that remain (November 2026, moderate and low, all inside Apostrophe's own dependencies): `@tiptap/core` 2 (fixed only in Tiptap 3, which Apostrophe 4 doesn't use yet), `glob` 13 and `minimatch` below 11 (fixed only in the next major), `i18next` 20 (fixed only in i18next 26) and `deepmerge` (no fixed version). They go away when Apostrophe updates them.
 
+The demo (`demo/package.json`) stays on **Apostrophe 4.34.1** for now (December 2026): Apostrophe 4.35 redesigned the *Localize…* wizard (the option is called *Translate content*, under *Automatic translation*; progress and the result are shown in the wizard itself, *Done* closes it, no notification any more). The module translates there as before (checked against the stand-in), but `tests/e2e/live.mjs`, `tests/docs/screenshots.mjs`, `tests/docs/movie.mjs` and the guides still describe 4.34's wizard. Moving the demo to 4.35 needs them adapted in the same commit.
+
 `vendor/supertext-sdk` and `vendor/supertext-plugin-health` aren't watched by Dependabot: update them with `npm run vendor-sdk` and `npm run vendor-plugin-health -- <tag>` (see *Supertext SDK* and *Supertext Plugin Health*).
 
 ## Code quality and security checks
