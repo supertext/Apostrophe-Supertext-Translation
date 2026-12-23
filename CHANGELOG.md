@@ -8,6 +8,7 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 - Version reports and the ping answer name the plugin by its slug, `apostrophe-supertext-translation`: the GitHub repository name in lower case, the identifier Supertext uses for it everywhere (admin plane, platform-api, Plugin Health). It sent `Apostrophe-Supertext-Translation` before; Plugin Health maps the old name, so the installation keeps its history. Requests to the Supertext API keep their User-Agent.
 - node-html-parser 9.0.22 (was 9.0.7). The demo image runs on Debian 13 "trixie" (`node:26-trixie-slim`, was bookworm).
+- Supertext SDK 0.8.3 (was 0.7.0; the module keeps using API v1, nothing changes for editors). The demo runs ApostropheCMS 4.35.0 (was 4.34.1) on a refreshed `node:26-trixie-slim` image; Playwright 1.66.1 for the docs screenshots and the end-to-end test.
 
 ### Security
 
